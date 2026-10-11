@@ -1,0 +1,9 @@
+{
+  "name": "qwen-local-filesystem-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned filesystem MCP dependency for the local Qwen runtime",
+  "dependencies": {
+    "@modelcontextprotocol/server-filesystem": "1.0.0"
+  }
+}
